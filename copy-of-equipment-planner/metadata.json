@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Equipment Planner",
+  "description": "An application to create and schedule upcoming projects and manage equipment allocation. It prevents double-booking of equipment with an override option.",
+  "requestFramePermissions": []
+}
